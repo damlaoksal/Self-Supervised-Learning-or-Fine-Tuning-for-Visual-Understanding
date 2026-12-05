@@ -1,0 +1,107 @@
+======================================
+CMP722 - Final Test Evaluation
+Job ID: 1686167
+Node: kolyoz34
+Start time: Fri Dec  4 07:29:31 PM +03 2026
+======================================
+Fri Dec  4 19:29:31 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H200                    On  |   00000000:42:00.0 Off |                    0 |
+| N/A   42C    P0             77W /  700W |       0MiB / 143771MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+============================================================
+CMP722 - FINAL TEST EVALUATION
+============================================================
+Device: cuda
+GPU: NVIDIA H200
+Test samples: 10000
+
+------------------------------------------------------------
+Evaluating: Scratch
+------------------------------------------------------------
+Preprocessing: 32x32 + CIFAR-10 normalization
+Checkpoint epoch: 53
+Test Loss:  0.5224
+Accuracy:   85.41%
+Precision:  0.8544
+Recall:     0.8541
+F1-score:   0.8540
+Confusion matrix saved: results/final_comparison/confusion_matrix_scratch.csv
+
+------------------------------------------------------------
+Evaluating: Scratch_224
+------------------------------------------------------------
+Preprocessing: 224x224 + ImageNet normalization
+Checkpoint epoch: 44
+Test Loss:  0.2971
+Accuracy:   93.22%
+Precision:  0.9325
+Recall:     0.9322
+F1-score:   0.9323
+Confusion matrix saved: results/final_comparison/confusion_matrix_scratch_224.csv
+
+------------------------------------------------------------
+Evaluating: SimCLR
+------------------------------------------------------------
+Preprocessing: 32x32 + CIFAR-10 normalization
+Checkpoint epoch: 31
+Test Loss:  0.6664
+Accuracy:   78.79%
+Precision:  0.7877
+Recall:     0.7879
+F1-score:   0.7875
+Confusion matrix saved: results/final_comparison/confusion_matrix_simclr.csv
+
+------------------------------------------------------------
+Evaluating: ImageNet_224
+------------------------------------------------------------
+Preprocessing: 224x224 + ImageNet normalization
+Checkpoint epoch: 36
+Test Loss:  0.2206
+Accuracy:   95.91%
+Precision:  0.9591
+Recall:     0.9591
+F1-score:   0.9590
+Confusion matrix saved: results/final_comparison/confusion_matrix_imagenet_224.csv
+
+------------------------------------------------------------
+Evaluating: SimCLR_224
+------------------------------------------------------------
+Preprocessing: 224x224 + ImageNet normalization
+Checkpoint epoch: 46
+Test Loss:  0.3137
+Accuracy:   92.48%
+Precision:  0.9248
+Recall:     0.9248
+F1-score:   0.9248
+Confusion matrix saved: results/final_comparison/confusion_matrix_simclr_224.csv
+
+===========================================================================
+FINAL TEST RESULTS
+===========================================================================
+Scratch         | Accuracy: 85.41% | Precision: 0.8544 | Recall: 0.8541 | F1: 0.8540
+Scratch_224     | Accuracy: 93.22% | Precision: 0.9325 | Recall: 0.9322 | F1: 0.9323
+SimCLR          | Accuracy: 78.79% | Precision: 0.7877 | Recall: 0.7879 | F1: 0.7875
+ImageNet_224    | Accuracy: 95.91% | Precision: 0.9591 | Recall: 0.9591 | F1: 0.9590
+SimCLR_224      | Accuracy: 92.48% | Precision: 0.9248 | Recall: 0.9248 | F1: 0.9248
+
+Results saved to: results/final_comparison/final_test_metrics.csv
+Evaluation completed.
+======================================
+Evaluation finished: Fri Dec  4 07:33:29 PM +03 2026
+======================================

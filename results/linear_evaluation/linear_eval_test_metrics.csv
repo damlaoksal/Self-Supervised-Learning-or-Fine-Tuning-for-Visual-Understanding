@@ -1,0 +1,2 @@
+Experiment,Checkpoint Epoch,Test Loss,Accuracy,Precision,Recall,F1-score
+SimCLR_Linear_Evaluation,47,1.3798748208999634,0.5169,0.5094773167539883,0.5169,0.5069745087889244

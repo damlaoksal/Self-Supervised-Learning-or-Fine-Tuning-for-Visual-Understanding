@@ -1,0 +1,370 @@
+======================================
+CMP722 - SimCLR 224x224 Fine-tuning
+Job ID: 1686015
+Node: kolyoz18
+Start time: Fri Dec  4 06:59:58 PM +03 2026
+======================================
+Fri Dec  4 18:59:58 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.95.05              Driver Version: 580.95.05      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA H100 80GB HBM3          On  |   00000000:D4:00.0 Off |                    0 |
+| N/A   43C    P0             76W /  700W |       0MiB /  81559MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+============================================================
+SimCLR 224x224 Fine-Tuning
+============================================================
+Device: cuda
+GPU: NVIDIA H100 80GB HBM3
+Training samples: 45000
+Validation samples: 5000
+Loaded SimCLR encoder from: checkpoints/simclr_224/simclr_224_encoder.pth
+Classification layer will be trained from scratch.
+AMP enabled: True
+Batch size: 128
+Epochs: 50
+Encoder LR: 0.0001
+Head LR: 0.001
+
+Epoch [1/50]
+Train Loss: 1.0268 | Train Acc: 78.10%
+Val Loss: 0.9065 | Val Acc: 83.30%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [2/50]
+Train Loss: 0.8544 | Train Acc: 85.83%
+Val Loss: 0.8617 | Val Acc: 85.40%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [3/50]
+Train Loss: 0.8036 | Train Acc: 88.36%
+Val Loss: 0.8419 | Val Acc: 86.46%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [4/50]
+Train Loss: 0.7669 | Train Acc: 89.89%
+Val Loss: 0.8117 | Val Acc: 87.42%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [5/50]
+Train Loss: 0.7349 | Train Acc: 91.47%
+Val Loss: 0.7921 | Val Acc: 88.16%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [6/50]
+Train Loss: 0.7151 | Train Acc: 92.43%
+Val Loss: 0.7784 | Val Acc: 89.28%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [7/50]
+Train Loss: 0.6955 | Train Acc: 93.22%
+Val Loss: 0.7927 | Val Acc: 88.62%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [8/50]
+Train Loss: 0.6751 | Train Acc: 94.28%
+Val Loss: 0.7612 | Val Acc: 90.02%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [9/50]
+Train Loss: 0.6571 | Train Acc: 95.15%
+Val Loss: 0.7961 | Val Acc: 89.00%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [10/50]
+Train Loss: 0.6447 | Train Acc: 95.77%
+Val Loss: 0.7618 | Val Acc: 89.88%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 2/12
+
+Epoch [11/50]
+Train Loss: 0.6325 | Train Acc: 96.21%
+Val Loss: 0.7600 | Val Acc: 89.84%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [12/50]
+Train Loss: 0.6179 | Train Acc: 96.92%
+Val Loss: 0.7750 | Val Acc: 89.42%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [13/50]
+Train Loss: 0.6097 | Train Acc: 97.22%
+Val Loss: 0.7509 | Val Acc: 90.18%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [14/50]
+Train Loss: 0.6005 | Train Acc: 97.59%
+Val Loss: 0.7712 | Val Acc: 89.80%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [15/50]
+Train Loss: 0.5941 | Train Acc: 97.88%
+Val Loss: 0.7440 | Val Acc: 90.46%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [16/50]
+Train Loss: 0.5852 | Train Acc: 98.16%
+Val Loss: 0.7541 | Val Acc: 90.08%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [17/50]
+Train Loss: 0.5821 | Train Acc: 98.37%
+Val Loss: 0.7537 | Val Acc: 90.22%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 2/12
+
+Epoch [18/50]
+Train Loss: 0.5729 | Train Acc: 98.69%
+Val Loss: 0.7596 | Val Acc: 90.00%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 3/12
+
+Epoch [19/50]
+Train Loss: 0.5701 | Train Acc: 98.68%
+Val Loss: 0.7284 | Val Acc: 91.26%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [20/50]
+Train Loss: 0.5631 | Train Acc: 98.97%
+Val Loss: 0.7341 | Val Acc: 90.82%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [21/50]
+Train Loss: 0.5587 | Train Acc: 99.13%
+Val Loss: 0.7214 | Val Acc: 91.50%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [22/50]
+Train Loss: 0.5560 | Train Acc: 99.11%
+Val Loss: 0.7253 | Val Acc: 91.50%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [23/50]
+Train Loss: 0.5539 | Train Acc: 99.19%
+Val Loss: 0.7195 | Val Acc: 91.22%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [24/50]
+Train Loss: 0.5481 | Train Acc: 99.33%
+Val Loss: 0.7112 | Val Acc: 91.52%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [25/50]
+Train Loss: 0.5474 | Train Acc: 99.33%
+Val Loss: 0.7268 | Val Acc: 91.02%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [26/50]
+Train Loss: 0.5437 | Train Acc: 99.40%
+Val Loss: 0.7269 | Val Acc: 91.22%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 2/12
+
+Epoch [27/50]
+Train Loss: 0.5447 | Train Acc: 99.36%
+Val Loss: 0.7136 | Val Acc: 91.64%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 3/12
+
+Epoch [28/50]
+Train Loss: 0.5396 | Train Acc: 99.52%
+Val Loss: 0.7139 | Val Acc: 91.22%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 4/12
+
+Epoch [29/50]
+Train Loss: 0.5361 | Train Acc: 99.64%
+Val Loss: 0.7043 | Val Acc: 91.90%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [30/50]
+Train Loss: 0.5382 | Train Acc: 99.51%
+Val Loss: 0.7113 | Val Acc: 91.88%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 1/12
+
+Epoch [31/50]
+Train Loss: 0.5371 | Train Acc: 99.50%
+Val Loss: 0.7133 | Val Acc: 91.38%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 2/12
+
+Epoch [32/50]
+Train Loss: 0.5332 | Train Acc: 99.64%
+Val Loss: 0.7088 | Val Acc: 91.64%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 3/12
+
+Epoch [33/50]
+Train Loss: 0.5326 | Train Acc: 99.60%
+Val Loss: 0.7112 | Val Acc: 91.08%
+Encoder LR: 0.0001000 | Head LR: 0.0010000
+Early stopping counter: 4/12
+
+Epoch [34/50]
+Train Loss: 0.5323 | Train Acc: 99.62%
+Val Loss: 0.7114 | Val Acc: 91.64%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Early stopping counter: 5/12
+
+Epoch [35/50]
+Train Loss: 0.5203 | Train Acc: 99.88%
+Val Loss: 0.6862 | Val Acc: 92.34%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [36/50]
+Train Loss: 0.5168 | Train Acc: 99.93%
+Val Loss: 0.6834 | Val Acc: 92.46%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [37/50]
+Train Loss: 0.5159 | Train Acc: 99.96%
+Val Loss: 0.6844 | Val Acc: 92.70%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Early stopping counter: 1/12
+
+Epoch [38/50]
+Train Loss: 0.5148 | Train Acc: 99.96%
+Val Loss: 0.6820 | Val Acc: 92.80%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [39/50]
+Train Loss: 0.5143 | Train Acc: 99.95%
+Val Loss: 0.6820 | Val Acc: 92.56%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Early stopping counter: 1/12
+
+Epoch [40/50]
+Train Loss: 0.5144 | Train Acc: 99.96%
+Val Loss: 0.6835 | Val Acc: 92.68%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Early stopping counter: 2/12
+
+Epoch [41/50]
+Train Loss: 0.5148 | Train Acc: 99.95%
+Val Loss: 0.6884 | Val Acc: 92.52%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Early stopping counter: 3/12
+
+Epoch [42/50]
+Train Loss: 0.5145 | Train Acc: 99.94%
+Val Loss: 0.6955 | Val Acc: 91.78%
+Encoder LR: 0.0000500 | Head LR: 0.0005000
+Early stopping counter: 4/12
+
+Epoch [43/50]
+Train Loss: 0.5143 | Train Acc: 99.93%
+Val Loss: 0.6907 | Val Acc: 92.28%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Early stopping counter: 5/12
+
+Epoch [44/50]
+Train Loss: 0.5111 | Train Acc: 99.97%
+Val Loss: 0.6764 | Val Acc: 92.84%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [45/50]
+Train Loss: 0.5099 | Train Acc: 99.98%
+Val Loss: 0.6784 | Val Acc: 92.50%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Early stopping counter: 1/12
+
+Epoch [46/50]
+Train Loss: 0.5096 | Train Acc: 99.99%
+Val Loss: 0.6749 | Val Acc: 92.66%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Best checkpoint updated.
+Early stopping counter: 0/12
+
+Epoch [47/50]
+Train Loss: 0.5091 | Train Acc: 99.99%
+Val Loss: 0.6779 | Val Acc: 92.56%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Early stopping counter: 1/12
+
+Epoch [48/50]
+Train Loss: 0.5093 | Train Acc: 99.98%
+Val Loss: 0.6778 | Val Acc: 92.70%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Early stopping counter: 2/12
+
+Epoch [49/50]
+Train Loss: 0.5091 | Train Acc: 99.99%
+Val Loss: 0.6763 | Val Acc: 92.62%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Early stopping counter: 3/12
+
+Epoch [50/50]
+Train Loss: 0.5090 | Train Acc: 99.98%
+Val Loss: 0.6824 | Val Acc: 92.68%
+Encoder LR: 0.0000250 | Head LR: 0.0002500
+Early stopping counter: 4/12
+
+============================================================
+SimCLR 224x224 fine-tuning completed.
+Best validation loss: 0.6749
+Validation accuracy at best loss: 92.66%
+Training log: results/simclr_224_finetune/simclr_224_finetuning.csv
+============================================================
+======================================
+SimCLR 224x224 fine-tuning finished: Fri Dec  4 07:25:06 PM +03 2026
+======================================
