@@ -2,6 +2,8 @@
 
 ## Table of Contents
  
+## Table of Contents
+
 1. [Project Overview](#1-project-overview)
 2. [Project Structure](#2-project-structure)
 3. [Environment Setup](#3-environment-setup)
@@ -9,7 +11,8 @@
 5. [Running Experiments](#5-running-experiments)
 6. [Evaluation Metrics](#6-evaluation-metrics)
 7. [Results and Visualizations](#7-results-and-visualizations)
-8. [References](#8-references)
+8. [Model Checkpoints](#8-model-checkpoints)
+9. [References](#9-references)
  
 ## 1. Project Overview
  
